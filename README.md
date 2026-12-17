@@ -3,7 +3,7 @@
 ## Elevate Labs – Cybersecurity Internship
 
 ### Objective
-To capture live network traffic and identify different network protocols using Wireshark.
+To capture live network traffic, identify different network protocols and understand their functions using Wireshark.
 
 ### Tools Used
 - Wireshark
@@ -15,10 +15,10 @@ To capture live network traffic and identify different network protocols using W
 - Analyzed traffic using Protocol Hierarchy Statistics.
 - Applied TCP, UDP and mDNS display filters.
 - Identified five different network protocols.
-- Saved the captured traffic in PCAP format.
-- Prepared a detailed analysis report.
+- Exported captured traffic in PCAP format.
+- Prepared a detailed analysis report with screenshots.
 
-### Capture Results
+### Original Capture Results
 
 | Protocol | Packets | Percentage |
 |---|---:|---:|
@@ -31,15 +31,20 @@ To capture live network traffic and identify different network protocols using W
 - Total packets captured: 779
 - Dropped packets: 0
 
+### Repository Contents
+- PDF report with screenshots and protocol analysis.
+- Network_Capture_Sanitized.pcap
+- README.md
+
 ### Privacy Note
-The original PCAP file is retained locally pending privacy verification.
+The submitted PCAP file has been sanitized to protect sensitive network information. Original packet counts are retained, while identifying IP addresses are masked and application payloads are removed. Detailed mDNS message analysis and checksum validation may be limited in the sanitized version. The report reflects the original capture results.
 
 ### Learning Outcomes
-- Live network packet capture
-- Network protocol identification
-- Wireshark display filtering
-- Packet structure analysis
-- Basic network troubleshooting
+- Understanding live network packet capture.
+- Identifying different network protocols.
+- Applying Wireshark display filters.
+- Understanding packet structure and protocol layers.
+- Developing basic network analysis and troubleshooting skills.
 
 ### Conclusion
-Successfully captured and analyzed network traffic using Wireshark, gaining practical experience in packet analysis and network protocols.
+Successfully captured and analyzed network traffic using Wireshark, gaining practical experience in packet capture, protocol identification and network traffic analysis.
